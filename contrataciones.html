@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es-es" dir="ltr">
+<head>
+<meta charset="utf-8">
+	<meta name="author" content="Administrador">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="ENDE CORANI S.A.">
+	<meta property="og:locale" content="es_BO">
+	<meta property="og:title" content="Contrataciones | ENDE CORANI">
+	<meta property="og:description" content="Convocatorias públicas y sus resultados, sistema de contrataciones ENDE, requerimiento de personal y registro de proveedores de ENDE CORANI.">
+	<meta name="description" content="Convocatorias públicas y sus resultados, sistema de contrataciones ENDE, requerimiento de personal y registro de proveedores de ENDE CORANI.">
+	<title>Contrataciones | ENDE CORANI</title>
+  <!-- primero: incluye <meta charset="utf-8"> -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="preload" href="assets/vendor/montserrat/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/marca.css">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/demo/demo.css">
+</head>
+<body data-page="contrataciones">
+<div id="site-header"></div>
+<main id="main">
+
+<div id="system-message-container" aria-live="polite"></div>
+
+<section class="page-head" data-r="ridge"><div class="wrap">
+  <ol class="crumbs"><li><a href="index.html">Inicio</a></li><li>Contrataciones</li></ol>
+  <h1>Contrataciones</h1>
+  <p class="lead">Convocatorias públicas, requerimiento de personal y registro de proveedores.</p>
+</div></section>
+
+<div class="wrap band layout">
+  <nav class="subnav" aria-label="Secciones"><a href="#convocatorias">Convocatorias</a><a href="#sistema">Sistema ENDE</a><a href="#personal">Personal</a><a href="#registro">Registro de proveedores</a><a href="#proveedores">Lista de proveedores</a></nav>
+  <div>
+    <section class="block" id="convocatorias" data-calls>
+      <h2>Convocatorias públicas</h2>
+      <div class="toolbar">
+        <label class="sr" for="cq">Buscar convocatoria</label><input id="cq" name="q" type="search" placeholder="Buscar por código u objeto">
+        <label class="sr" for="cs">Estado</label><select id="cs" name="st"><option value="">Todos los estados</option><option value="vigente">Vigentes</option><option value="cerrada">Cerradas</option><option value="adjudicada">Adjudicadas</option></select>
+      </div>
+      <div class="table-wrap"><table class="stack"><thead><tr><th>Código</th><th>Objeto</th><th>Modalidad</th><th>Publicación</th><th>Cierre</th><th>Estado</th></tr></thead><tbody></tbody></table></div>
+      <div class="empty" hidden><b>No hay convocatorias con esos filtros</b>Cambia el estado o revisa el código.</div>
+      <p class="note" style="margin-top:12px">Convocatorias de ejemplo.</p>
+    </section>
+
+    <section class="block prose" id="sistema">
+      <h2>Sistema de contrataciones ENDE</h2>
+      <p>Los procesos de contratación de las empresas de ENDE Corporación se gestionan en la plataforma corporativa, conforme al Reglamento de Adquisiciones de Bienes, Construcción de Obras y Contratación de Servicios vigente.</p>
+      <a class="btn btn-ghost" href="https://www.ende.bo" target="_blank" rel="noopener">Ir al sistema de contrataciones<svg class="icon"><use href="assets/img/icons.svg#i-external-link"/></svg></a>
+    </section>
+
+    <section class="block" id="personal">
+      <h2>Requerimiento de personal</h2>
+      <ul class="docs">
+        <li class="doc"><span class="ft">PDF</span><div><b>Ingeniero(a) electromecánico(a) para la Central Santa Isabel</b><span>Plazo de postulación: 5 de diciembre de 2026</span></div><a class="btn btn-ghost" href="#" data-demo><svg class="icon"><use href="assets/img/icons.svg#i-download"/></svg><span>Ver perfil</span></a></li>
+        <li class="doc"><span class="ft">PDF</span><div><b>Técnico(a) en mantenimiento de aerogeneradores, Qollpana</b><span>Plazo de postulación: 10 de diciembre de 2026</span></div><a class="btn btn-ghost" href="#" data-demo><svg class="icon"><use href="assets/img/icons.svg#i-download"/></svg><span>Ver perfil</span></a></li>
+      </ul>
+    </section>
+
+    <section class="block" id="registro">
+      <h2>Regístrate como proveedor</h2>
+      <p class="muted">Completa los cuatro pasos. Los campos marcados con <span style="color:var(--spark)">*</span> son obligatorios.</p>
+      <ol class="steps"><li>Empresa</li><li>Contacto</li><li>Documentos</li><li>Confirmación</li></ol>
+      <form class="form" data-validate="prov-ok" novalidate>
+        <div class="step">
+          <div class="field"><label for="p1">Razón social <span class="req">*</span></label><input id="p1" required autocomplete="organization"><div class="msg">Escribe la razón social de la empresa.</div></div>
+          <div class="row">
+            <div class="field"><label for="p2">NIT <span class="req">*</span></label><input id="p2" required inputmode="numeric" pattern="[0-9]{6,15}"><div class="msg">El NIT debe tener solo números (6 a 15 dígitos).</div></div>
+            <div class="field"><label for="p3">Rubro <span class="req">*</span></label><select id="p3" required><option value="">Elige un rubro</option><option>Bienes</option><option>Obras</option><option>Servicios generales</option><option>Consultoría</option></select><div class="msg">Elige el rubro principal.</div></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="p4">Ciudad</label><input id="p4" autocomplete="address-level2"></div>
+            <div class="field"><label for="p5">Dirección</label><input id="p5" autocomplete="street-address"></div>
+          </div>
+          <div class="form-nav"><span></span><button type="button" class="btn btn-primary" data-next>Continuar<svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></button></div>
+        </div>
+        <div class="step">
+          <div class="field"><label for="p6">Representante legal <span class="req">*</span></label><input id="p6" required autocomplete="name"><div class="msg">Escribe el nombre del representante legal.</div></div>
+          <div class="row">
+            <div class="field"><label for="p7">Correo electrónico <span class="req">*</span></label><input id="p7" type="email" required autocomplete="email"><div class="msg">Escribe un correo válido, por ejemplo nombre@empresa.bo.</div></div>
+            <div class="field"><label for="p8">Teléfono <span class="req">*</span></label><input id="p8" type="tel" required autocomplete="tel"><div class="msg">Escribe un número de contacto.</div></div>
+          </div>
+          <div class="form-nav"><button type="button" class="btn btn-ghost" data-prev>Atrás</button><button type="button" class="btn btn-primary" data-next>Continuar<svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></button></div>
+        </div>
+        <div class="step">
+          <div class="field"><span style="display:block;font-weight:600;margin-bottom:6px">Documentos (NIT, matrícula de comercio, poder del representante)</span>
+            <label class="drop"><svg class="icon"><use href="assets/img/icons.svg#i-upload"/></svg><b>Arrastra los archivos aquí o haz clic para elegirlos</b><span data-t="PDF, máximo 10 MB por archivo">PDF, máximo 10 MB por archivo</span><input type="file" accept="application/pdf" multiple class="sr"></label></div>
+          <div class="form-nav"><button type="button" class="btn btn-ghost" data-prev>Atrás</button><button type="button" class="btn btn-primary" data-next>Continuar<svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></button></div>
+        </div>
+        <div class="step">
+          <label class="check"><input type="checkbox" required id="p9"> <span>Declaro que la información es verídica y autorizo su uso para el registro de proveedores de ENDE CORANI.</span></label>
+          <div class="form-nav" style="margin-top:12px"><button type="button" class="btn btn-ghost" data-prev>Atrás</button><button class="btn btn-primary">Enviar registro<svg class="icon"><use href="assets/img/icons.svg#i-send"/></svg></button></div>
+        </div>
+      </form>
+      <div class="success" id="prov-ok" tabindex="-1" role="status"><svg class="icon"><use href="assets/img/icons.svg#i-circle-check"/></svg><b>Registro recibido</b><span>Revisaremos tu información y te escribiremos al correo indicado. En el sitio publicado, este formulario se guarda en el CMS.</span></div>
+    </section>
+
+    <section class="block" id="proveedores">
+      <h2>Lista de proveedores</h2>
+      <p class="muted">Proveedores habilitados por rubro. La lista completa se publica en formato descargable.</p>
+      <ul class="docs"><li class="doc"><span class="ft xls">XLS</span><div><b>Lista de proveedores registrados</b><span>Actualizada a noviembre de 2026 · 180 KB</span></div><a class="btn btn-ghost" href="#" data-demo><svg class="icon"><use href="assets/img/icons.svg#i-download"/></svg><span>Descargar</span></a></li></ul>
+    </section>
+  </div>
+</div> 
+
+<section class="compartir-pagina" aria-label="Compartir esta página"><div class="wrap">
+  <span class="compartir-titulo">Compartir esta página</span>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Flocalhost%3A8502%2Fcontrataciones.html" target="_blank" rel="noopener" aria-label="Compartir en Facebook"><svg aria-hidden="true"><use href="assets/img/icons.svg#b-facebook"/></svg></a>
+    <a href="https://twitter.com/intent/tweet?url=http%3A%2F%2Flocalhost%3A8502%2Fcontrataciones.html&amp;text=Contrataciones%20%7C%20ENDE%20CORANI" target="_blank" rel="noopener" aria-label="Compartir en X"><svg aria-hidden="true"><use href="assets/img/icons.svg#b-x"/></svg></a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A8502%2Fcontrataciones.html" target="_blank" rel="noopener" aria-label="Compartir en LinkedIn"><svg aria-hidden="true"><use href="assets/img/icons.svg#b-linkedin"/></svg></a>
+    <a href="https://wa.me/?text=Contrataciones%20%7C%20ENDE%20CORANI%20http%3A%2F%2Flocalhost%3A8502%2Fcontrataciones.html" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp"><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-send"/></svg></a>
+  <button type="button" data-copiar-enlace aria-label="Copiar enlace"><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-external-link"/></svg></button>
+  <span class="compartir-estado small" role="status"></span>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script>
+window.TPL_ASSETS = "assets\/";
+window.SITE_HOME = "index.html";
+window.SITE_LOGO = "assets\/img\/marca\/logo-color.png";
+window.SITE_LOGO_BLANCO = "assets\/img\/marca\/logo-blanco.png";
+window.ENDE_ANIM = {"animaciones":true};
+window.SITE_INST = [{"src":"assets/img/marca/ende-corporacion.png","alt":"ENDE Corporación","href":"https://www.ende.bo"}];
+window.ENDE_VIDEO = "";
+</script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/plantilla.js"></script>
+<script src="assets/vendor/gsap/gsap.min.js"></script>
+<script src="assets/vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/gsap/SplitText.min.js"></script>
+<script src="assets/js/animaciones.js"></script>
+
+<script src="assets/demo/demo.js"></script>
+</body>
+</html>

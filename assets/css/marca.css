@@ -1,0 +1,136 @@
+/* =====================================================================
+   MARCA ENDE 2026 — se carga DESPUÉS de site.css y solo sobrescribe.
+   Fuente: "Guía de Manejo de Marca ENDE Corporación 2026" (preliminar).
+
+   Primarios   Azul institucional oscuro #021E68 · Amarillo energético #F8BB28 · Gris oscuro #363534
+   Secundarios Dorado #C9A751 · Amarillo claro #FFE659 · Verde agua #5FBBB9
+               Azul grisáceo oscuro #242732 · Gris #666667 · Azul medio #26367A
+   Tipografías Montserrat (textos) · Resonate (títulos, si se instala la licencia)
+
+   Reglas de la guía aplicadas:
+   - Azul: identidad, encabezados y fondos principales.
+   - Amarillo: énfasis y llamados a la acción; nunca como fondo dominante.
+   - Gris oscuro: textos largos.  Verde agua: contenidos de energía renovable.
+   ===================================================================== */
+
+@font-face{font-family:"Montserrat";src:url(../vendor/montserrat/montserrat-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(../vendor/montserrat/montserrat-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+
+:root{
+  /* Paleta oficial */
+  --ende-azul:#021E68; --ende-amarillo:#F8BB28; --ende-gris-oscuro:#363534;
+  --ende-dorado:#C9A751; --ende-amarillo-claro:#FFE659; --ende-turquesa:#5FBBB9;
+  --ende-azul-grisaceo:#242732; --ende-gris:#666667; --ende-azul-medio:#26367A;
+
+  /* Tokens del front original re-mapeados a la marca */
+  --paper:#fff; --mist:#F3F4F7; --mist-2:#E7E9EF; --line:#DADDE5;
+  --ink:#242732; --ink-2:#4B4C50; --ink-3:#666667;
+  --lake:var(--ende-azul); --lake-deep:#011449; --river:var(--ende-azul-medio); --river-soft:#E5E8F3;
+  --forest:#2F8C89; --forest-soft:#E2F3F2;          /* verde agua, oscurecido para texto legible */
+  --accent:var(--ende-amarillo); --accent-soft:#FFF6D6;
+  --display:"Resonate","Montserrat",system-ui,sans-serif;
+  --text:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --shadow:0 1px 2px rgba(2,30,104,.06),0 8px 24px -8px rgba(2,30,104,.18);
+  --shadow-lg:0 2px 4px rgba(2,30,104,.06),0 24px 48px -16px rgba(2,30,104,.28);
+}
+
+body{font-size:16px;color:var(--ink)}
+h1,h2,h3,h4{font-stretch:normal;color:var(--ende-azul);letter-spacing:-.025em}
+h1{font-weight:800} h2{font-weight:750}
+::selection{background:var(--ende-amarillo);color:var(--ende-azul)}
+:focus-visible{outline-color:var(--ende-azul-medio)}
+
+/* Llamados a la acción en amarillo energético (texto azul: contraste 9:1) */
+.btn-primary{background:var(--ende-amarillo);color:var(--ende-azul)}
+.btn-primary:hover{background:var(--ende-amarillo-claro);color:var(--ende-azul)}
+.btn-ghost{border-color:var(--ende-azul);color:var(--ende-azul)}
+.chip[aria-pressed=true]{background:var(--ende-azul)}
+.legend b{background:var(--ende-azul)}
+.state.vigente,.tag.eolica{color:#1F6664}
+
+/* ---------- Logotipo (imagen) en cabecera, menú móvil y pie ---------- */
+.brand{gap:0}
+.brand-logo{height:50px;width:auto}
+.footer .brand-logo{height:60px}
+@media(max-width:760px){.brand-logo{height:40px}}
+
+/* Cabecera institucional (TDR 2.1): fondo blanco + logotipos en orden jerárquico */
+.logos-inst{display:flex;align-items:center;gap:14px;padding-left:16px;margin-left:4px;border-left:1px solid var(--line);flex:none}
+.logos-inst img{height:40px;width:auto;display:block}
+.logos-inst a{display:block;opacity:.95;transition:opacity .2s}
+.logos-inst a:hover{opacity:1}
+@media(max-width:1240px){.logos-inst{display:none}}
+
+/* Cabecera dinámica: compacta al bajar, se oculta y reaparece al subir */
+.site-header{transition:transform .45s var(--ease),box-shadow .3s}
+.site-header.oculta{transform:translateY(-100%)}
+.site-header .brand-logo,.logos-inst img{transition:height .35s var(--ease)}
+.site-header.compacta .brand-logo{height:40px}
+.site-header.compacta .logos-inst img{height:32px}
+@media(prefers-reduced-motion:reduce){.site-header.oculta{transform:none}}
+
+/* Compartir esta página (TDR 5: botones para compartir) */
+.compartir-pagina{border-top:1px solid var(--line);padding-block:22px}
+.compartir-pagina .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.compartir-titulo{font-weight:650;color:var(--ende-azul);margin-right:6px}
+.compartir-pagina a,.compartir-pagina button{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ende-azul);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.compartir-pagina a:hover,.compartir-pagina button:hover{background:var(--ende-azul);border-color:var(--ende-azul);color:#fff}
+.compartir-pagina svg{width:18px;height:18px;fill:currentColor}
+.compartir-estado{color:var(--ink-3)}
+
+/* Video corporativo en ventana (TDR 1.1.1) */
+.video-modal{width:min(1100px,94vw);padding:0;border:0;border-radius:14px;background:#000;overflow:visible}
+.video-modal::backdrop{background:rgba(1,20,73,.85)}
+.video-marco{aspect-ratio:16/9}
+.video-marco iframe{width:100%;height:100%;border:0;border-radius:14px;display:block}
+.video-cerrar{position:absolute;top:-46px;right:0;width:38px;height:38px;border-radius:50%;border:0;background:var(--ende-amarillo);
+  color:var(--ende-azul);font:700 1.5rem/1 var(--text);cursor:pointer}
+
+/* Barra superior y pie en azul institucional */
+.topbar{background:var(--ende-azul);color:#C9D2EA}
+.footer{background:var(--ende-azul-grisaceo);color:#B9BDC9}
+.footer h4{color:var(--ende-amarillo)}
+.band.deep{background:var(--ende-azul);color:#D3DAF0}
+.site-header.scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(2,30,104,.45)}
+
+/* ---------- Portada: fondo institucional azul con acento amarillo ---------- */
+.hero{background:radial-gradient(120% 90% at 85% 0%,#26367A 0%,#021E68 55%,#011449 100%);color:#fff}
+.hero h1{color:#fff}
+.hero h1 .acento{color:var(--ende-amarillo)}
+.hero .lead{color:#D3DAF0}
+.hero::before{content:"";position:absolute;inset:auto -10% 38% auto;width:55vw;max-width:780px;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(248,187,40,.16),rgba(248,187,40,0) 65%);pointer-events:none}
+.hero .searchbox{color:var(--ink)}
+.hero .cascade .caption{color:#fff}
+
+/* Encabezado de páginas internas: línea amarilla de energía */
+.page-head{background:linear-gradient(180deg,#fff 0%,var(--mist) 100%)}
+.page-head h1{position:relative;padding-bottom:.35em}
+.page-head h1::after{content:"";position:absolute;left:0;bottom:0;width:72px;height:5px;border-radius:3px;background:var(--ende-amarillo)}
+
+/* ---------- Intro con el logotipo ---------- */
+html.intro-activa{overflow:hidden}
+html.intro-off .intro{display:none}
+.intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;
+  animation:intro-respaldo .5s 6s forwards}           /* si el JS fallara, se oculta sola */
+@keyframes intro-respaldo{to{opacity:0;visibility:hidden}}
+.intro__cortina,.intro__panel{position:absolute;inset:0}
+.intro__cortina{background:var(--ende-amarillo)}
+.intro__panel{background:radial-gradient(120% 90% at 50% 40%,#26367A 0%,#021E68 55%,#011449 100%)}
+.intro__contenido{position:relative;display:grid;justify-items:center;gap:22px;padding:24px}
+.intro__logo{position:relative;width:min(520px,74vw);aspect-ratio:960/442}
+.intro__logo img{position:absolute;inset:0;width:100%;height:100%}
+.intro__letras{clip-path:inset(0 0 0 0)}
+.intro__linea{width:min(520px,74vw);height:3px;border-radius:2px;background:linear-gradient(90deg,rgba(248,187,40,0),var(--ende-amarillo) 30%,var(--ende-amarillo) 70%,rgba(248,187,40,0));transform-origin:left}
+.intro__lema{margin:0;color:#D3DAF0;font:600 clamp(.72rem,1.6vw,.9rem)/1.4 var(--text);letter-spacing:.32em;text-transform:uppercase;text-align:center}
+.intro__saltar{position:absolute;right:20px;bottom:20px;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;
+  font:600 .8125rem/1 var(--text);padding:10px 16px;border-radius:999px;cursor:pointer}
+.intro__saltar:hover{border-color:var(--ende-amarillo);color:var(--ende-amarillo)}
+
+/* ---------- Animaciones con GSAP ---------- */
+/* Con GSAP activo, el efecto .reveal original lo reemplaza animaciones.js */
+.anim-gsap .reveal{opacity:1;transform:none;transition:none}
+.split-linea{padding-bottom:.08em;margin-bottom:-.08em}   /* evita recortar descendentes (g, p, y) */
+
+@media(prefers-reduced-motion:reduce){.intro{display:none}html.intro-activa{overflow:auto}}

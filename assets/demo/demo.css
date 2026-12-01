@@ -1,0 +1,7 @@
+/* Aviso de demostración (solo en la versión estática para GitHub Pages) */
+.demo-aviso{position:fixed;left:12px;bottom:12px;z-index:900;max-width:min(360px,calc(100vw - 24px));
+  background:#021E68;color:#fff;border-left:4px solid #F8BB28;border-radius:10px;padding:10px 14px;
+  font:500 .78rem/1.4 "Montserrat",system-ui,sans-serif;box-shadow:0 10px 30px -10px rgba(0,0,0,.45)}
+.demo-aviso b{color:#F8BB28}
+.demo-aviso button{float:right;margin:-4px -6px 0 8px;background:none;border:0;color:#fff;font-size:1.1rem;cursor:pointer}
+.demo-form-aviso{background:#FFF6D6;border:1px solid #F8BB28;color:#242732;border-radius:10px;padding:10px 14px;margin-bottom:16px;font-size:.875rem}

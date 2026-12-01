@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-es" dir="ltr" class="intro-activa">
+<head>
+<meta charset="utf-8">
+	<meta name="author" content="Administrador">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="ENDE CORANI S.A.">
+	<meta property="og:locale" content="es_BO">
+	<meta property="og:title" content="ENDE CORANI S.A.">
+	<meta property="og:description" content="ENDE CORANI S.A., empresa de generación de energía hidroeléctrica y eólica de Cochabamba, filial de ENDE Corporación.">
+	<meta name="description" content="ENDE CORANI S.A., empresa de generación de energía hidroeléctrica y eólica de Cochabamba, filial de ENDE Corporación.">
+	<title>ENDE CORANI S.A.</title>
+  <!-- primero: incluye <meta charset="utf-8"> -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Decide ANTES de pintar si la intro se muestra (una vez por visita / reducir movimiento) */
+(function (d, vez) {
+  var h = d.documentElement, k = "ende-intro-vista";
+  try {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || (vez === "sesion" && sessionStorage.getItem(k))) {
+      h.classList.remove("intro-activa"); h.classList.add("intro-off"); return;
+    }
+    sessionStorage.setItem(k, "1");
+  } catch (e) {}
+})(document, "siempre");
+</script>
+
+<link rel="preload" href="assets/vendor/montserrat/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/marca.css">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/demo/demo.css">
+</head>
+<body data-page="index">
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__cortina"></div>
+  <div class="intro__panel"></div>
+  <div class="intro__contenido">
+    <div class="intro__logo">
+      <img class="intro__letras" src="assets/img/marca/intro-letras.png" alt="" width="960" height="442">
+      <img class="intro__ave" src="assets/img/marca/intro-ave.png" alt="" width="960" height="442">
+    </div>
+    <div class="intro__linea"></div>
+    <p class="intro__lema">Energía del agua y del viento</p>  </div>
+  <button type="button" class="intro__saltar">Saltar intro</button>
+</div>
+<div id="site-header"></div>
+<main id="main">
+
+<div id="system-message-container" aria-live="polite"></div>
+
+<section class="hero">
+  <div class="wrap hero-top">
+    <div>
+      <h1>Energía <span class="acento">del agua y del viento</span> para Bolivia</h1>
+      <p class="lead">Generamos electricidad limpia desde Cochabamba con seis centrales hidroeléctricas y eólicas conectadas al Sistema Interconectado Nacional.</p>
+    </div>
+    <form class="searchbox" action="buscar.html" data-search role="search">
+      <label for="q-home">¿Qué información buscas?</label>
+      <div class="sfield"><input id="q-home" name="q" type="search" placeholder="Convocatorias, memoria anual, POA…" autocomplete="off"><button class="btn btn-primary">Buscar</button></div>
+      <div class="chips"><a class="chip" href="contrataciones.html#convocatorias">Convocatorias vigentes</a><a class="chip" href="transparencia.html#rendicion">Rendición de cuentas</a><a class="chip" href="gestion.html#memoria">Memoria anual</a><a class="chip" href="transparencia.html#formulario">Presentar una denuncia</a></div>
+    </form>
+  </div>
+  <figure class="cascade" style="margin-inline:0;margin-bottom:0">
+    <div data-r="cascade"></div>
+    <ol class="legend wrap"><li><b>1</b>Corani · 64 MW</li><li><b>2</b>Santa Isabel · 91 MW</li><li><b>3</b>San José 1 · 55 MW</li><li><b>4</b>San José 2 · 69 MW</li></ol>
+    <figcaption class="caption">El agua del embalse Corani pasa por cuatro centrales en cascada. Esquema ilustrativo, no a escala.</figcaption>
+  </figure>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><h2>Nuestras centrales</h2><p class="muted">426 MW de potencia instalada entre hidroeléctrica y eólica.</p></div>
+      <div class="chips" data-filter-plants="#plants-home" role="group" aria-label="Filtrar por tipo"><button class="chip" data-v="all" aria-pressed="true">Todas</button><button class="chip" data-v="hidro" aria-pressed="false">Hidroeléctricas</button><button class="chip" data-v="eolica" aria-pressed="false">Eólica</button></div>
+    </div>
+    <div class="plants reveal" id="plants-home" data-r="plants"></div>
+    <p style="margin-top:24px"><a class="link-arrow" href="generacion.html">Cómo generamos energía<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a></p>
+  </div>
+</section>
+
+<section class="band mist">
+  <div class="wrap">
+    <div class="sec-head reveal"><div><h2>Trámites y accesos directos</h2><p class="muted">Lo que más buscan proveedores, postulantes y ciudadanos.</p></div></div>
+    <div class="services reveal">
+      <a class="service" href="contrataciones.html#convocatorias"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-megaphone"/></svg></span><div><b>Convocatorias públicas</b><span>Procesos de contratación vigentes y resultados</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      <a class="service" href="contrataciones.html#registro"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-briefcase"/></svg></span><div><b>Regístrate como proveedor</b><span>Formulario en línea en cuatro pasos</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      <a class="service" href="contrataciones.html#personal"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-users"/></svg></span><div><b>Requerimiento de personal</b><span>Convocatorias laborales abiertas</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      <a class="service" href="transparencia.html#rendicion"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-scale"/></svg></span><div><b>Rendición de cuentas</b><span>Informes de las audiencias inicial y final</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      <a class="service alert" href="transparencia.html#formulario"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-shield-alert"/></svg></span><div><b>Denuncias</b><span>Canal confidencial de la UTLCC y SITPRECO</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      <a class="service" href="tranca-cero.html#reporte"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-traffic-cone"/></svg></span><div><b>Reporta tu tranca</b><span>Avisa si un trámite se detuvo sin razón</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      <a class="service" href="gestion.html#memoria"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-book-open"/></svg></span><div><b>Memoria anual</b><span>Resultados de la gestión 2025</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      <a class="service" href="transparencia.html#consultas"><span class="ic"><svg class="icon"><use href="assets/img/icons.svg#i-file-text"/></svg></span><div><b>Solicitud de información</b><span>Pide información pública de la empresa</span></div><svg class="icon"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Noticias</h2><a class="btn btn-ghost" href="comunicacion.html#prensa">Ver todas las noticias<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a></div>
+    <div class="news reveal" data-r="news-home"></div>
+  </div>
+</section>
+
+<section class="band mist">
+  <div class="wrap">
+    <div class="feature reveal">
+      <div class="pic" data-r="scene" data-kind="works"></div>
+      <div class="body">
+        <span class="state vigente">En ejecución</span>
+        <h2 style="margin-top:16px">Proyecto Hidroeléctrico Miguillas</h2>
+        <p class="muted">Nueva generación hidroeléctrica para el país. La cámara de carga de Umapalca ya está lista para embalsar 80 mil metros cúbicos de agua.</p>
+        <dl class="facts"><div><dt>Estado</dt><dd>En ejecución</dd></div><div><dt>Hito reciente</dt><dd>Cámara de carga Umapalca</dd></div><div><dt>Otros proyectos</dt><dd>Hidroeléctricos y eólicos en estudio</dd></div><div><dt>Financiamiento</dt><dd><a href="proyectos.html#financiamiento">Ver fuentes</a></dd></div></dl>
+        <a class="btn btn-primary" href="proyectos.html#ejecucion">Ver proyectos<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap reveal">
+    <a class="video" href="https://www.youtube.com/channel/UCdRzY48uI3WHMIYscBAeN2A" target="_blank" rel="noopener">
+      <div class="bg" data-r="scene" data-kind="dam"></div>
+      <div class="over"><span class="play"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-play"/></svg></span><div><h2>Conoce ENDE CORANI</h2><p>Video corporativo: de los embalses de la cordillera a los aerogeneradores de Qollpana.</p></div></div>
+    </a>
+  </div>
+</section>
+
+<section class="band deep">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Somos parte de ENDE Corporación</h2><p>Empresas del sector eléctrico del Estado Plurinacional de Bolivia.</p></div><a class="btn btn-light" href="https://www.ende.bo" target="_blank" rel="noopener">Ir a ende.bo<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-external-link"/></svg></a></div>
+  </div>
+  <div class="marquee" data-r="filiales"></div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head reveal"><div><h2>Dónde estamos</h2><p class="muted">Oficina central en Cochabamba y centrales en tres zonas del departamento.</p></div></div>
+    <div class="contact reveal">
+      <div class="map" data-r="map"></div>
+      <div class="card">
+        <h3>Atención al público</h3>
+        <ul class="info">
+          <li><svg class="icon"><use href="assets/img/icons.svg#i-map-pin"/></svg><div><b>Dirección</b><span data-fill="direccion"></span></div></li>
+          <li><svg class="icon"><use href="assets/img/icons.svg#i-phone"/></svg><div><b>Teléfono</b><a href="tel:+59144235353" data-fill="telefono"></a></div></li>
+          <li><svg class="icon"><use href="assets/img/icons.svg#i-mail"/></svg><div><b>Correo</b><a href="mailto:endecorani@endecorani.bo" data-fill="correo"></a></div></li>
+          <li><svg class="icon"><use href="assets/img/icons.svg#i-clock"/></svg><div><b>Horario de atención</b><span data-fill="horario"></span></div></li>
+        </ul>
+        <a class="btn btn-primary" href="contacto.html">Escríbenos<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow-right"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section> 
+
+</main>
+<div id="site-footer"></div>
+<script>
+window.TPL_ASSETS = "assets\/";
+window.SITE_HOME = "index.html";
+window.SITE_LOGO = "assets\/img\/marca\/logo-color.png";
+window.SITE_LOGO_BLANCO = "assets\/img\/marca\/logo-blanco.png";
+window.ENDE_ANIM = {"animaciones":true};
+window.SITE_INST = [{"src":"assets/img/marca/ende-corporacion.png","alt":"ENDE Corporación","href":"https://www.ende.bo"}];
+window.ENDE_VIDEO = "";
+</script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/plantilla.js"></script>
+<script src="assets/vendor/gsap/gsap.min.js"></script>
+<script src="assets/vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/gsap/SplitText.min.js"></script>
+<script src="assets/js/animaciones.js"></script>
+
+<script src="assets/demo/demo.js"></script>
+</body>
+</html>
